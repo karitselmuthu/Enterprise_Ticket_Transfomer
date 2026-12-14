@@ -1,5 +1,9 @@
 # Enterprise Ticket Transformer
 
+[![CI](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml)
+
+
+
 ### From Transformer Fundamentals to Enterprise-Ready LLM Applications
 
 An educational AI engineering project for IT support ticket classification, built with natural language processing (NLP), Transformer architectures, and a planned Large Language Model (LLM) extension.
