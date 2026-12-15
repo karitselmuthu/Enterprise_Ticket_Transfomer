@@ -1,4 +1,5 @@
 # Enterprise Ticket Transformer
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_Ticket_Transfomer?style=flat-square)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml)
 
