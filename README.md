@@ -1,5 +1,5 @@
 # Enterprise Ticket Transformer
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_Ticket_Transfomer?style=flat-square)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/languages)
+**Languages:** [![Python 99.4%](https://img.shields.io/badge/Python-99.4%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/languages) [![Dockerfile 0.6%](https://img.shields.io/badge/Dockerfile-0.6%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_Ticket_Transfomer/actions/workflows/ci.yml)
 
